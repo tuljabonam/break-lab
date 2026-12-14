@@ -1,0 +1,8 @@
+{
+  "scenarios": [
+    {"id": "products", "path": "/products", "settings": {
+      "cursor_query": "cursor", "items_path": "items", "cursor_path": "next_cursor",
+      "item_id_path": "id", "order_sensitive": true, "max_pages": 10, "timeout": 2
+    }}
+  ]
+}

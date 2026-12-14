@@ -1,0 +1,5 @@
+[
+  {"id":"paginated-products","request":{"method":"GET","path":"/products?limit=2"},
+  "old":{"status":200,"body":{"items":[{"id":"a"},{"id":"b"}],"next_cursor":"page2","request_id":"old-123"}},
+  "new":{"status":200,"body":{"items":[{"id":"a"}],"next_cursor":null,"request_id":"new-456"}}}
+]

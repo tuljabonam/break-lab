@@ -1,0 +1,26 @@
+{
+  "scenarios": [
+    {
+      "id": "products_paginated",
+      "settings": {
+        "items_path": "data.records",
+        "cursor_path": "paging.next",
+        "item_id_path": "id",
+        "order_sensitive": true,
+        "max_pages": 20
+      },
+      "old": {
+        "pages": [
+          {"request_cursor": null, "status": 200, "body": {"data": {"records": [{"id": "A"}, {"id": "B"}]}, "paging": {"next": "cursor_2"}}},
+          {"request_cursor": "cursor_2", "status": 200, "body": {"data": {"records": [{"id": "C"}, {"id": "D"}]}, "paging": {"next": null}}}
+        ]
+      },
+      "new": {
+        "pages": [
+          {"request_cursor": null, "status": 200, "body": {"data": {"records": [{"id": "A"}, {"id": "B"}]}, "paging": {"next": "cursor_2"}}},
+          {"request_cursor": "cursor_2", "status": 200, "body": {"data": {"records": [{"id": "C"}]}, "paging": {"next": null}}}
+        ]
+      }
+    }
+  ]
+}

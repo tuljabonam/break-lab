@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "breaklab-api"
+version = "0.3.0"
+description = "Find API pagination regressions that schema diffs miss"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+breaklab = "breaklab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

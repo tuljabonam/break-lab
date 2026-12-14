@@ -1,0 +1,4 @@
+{
+  "openapi":"3.0.3","info":{"title":"Example Store","version":"1.0"},
+  "paths":{"/products":{"get":{"parameters":[],"responses":{"200":{"description":"OK","content":{"application/json":{"schema":{"type":"object","properties":{"items":{"type":"array","items":{"type":"object"}},"next_cursor":{"type":"string"}}}}}}}}}}
+}
